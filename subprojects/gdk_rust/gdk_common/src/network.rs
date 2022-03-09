@@ -45,7 +45,6 @@ pub struct Network {
     /// if on the same network, share the same headers chain file but it's
     /// required to use a single process.
     pub state_dir: String,
-
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
